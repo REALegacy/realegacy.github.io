@@ -183,6 +183,8 @@ class ChatBot {
 
     async sendChat(chatMsg) {
 
+        const chatWindow = document.getElementById("chat-bot-chat-window");
+
         const newMsg = new ChatBotChatBubble()
 
         const msg = newMsg.build(document.getElementById("chat-bot-chat-window"), false, "", "", chatMsg);
@@ -235,6 +237,10 @@ class ChatBot {
         typingIndicator.textContent = formattedBotName + translator.translate("chatbot.chat.typing", " Is aan het denken.")
         this.canSendMsg = false;
 
+        requestAnimationFrame(() => {
+            chatWindow.scrollTop = chatWindow.scrollHeight;
+        });
+
         await new Promise(resolve => setTimeout(resolve, helper.random(1000, 10000)));
 
         typingIndicator.textContent = "";
@@ -243,12 +249,18 @@ class ChatBot {
         const newMsgBot = new ChatBotChatBubble()
 
         
-        const msgBot = newMsgBot.build(document.getElementById("chat-bot-chat-window"), true, "chat-bot-chat-pfp-bot-" + this.gender, formattedBotName, aiResponse);
+        const msgBot = newMsgBot.build(chatWindow, true, "chat-bot-chat-pfp-bot-" + this.gender, formattedBotName, aiResponse);
 
         this.msgCashe.push(msgBot);
 
         this.playSound(responseKey);
+
+        requestAnimationFrame(() => {
+            chatWindow.scrollTop = chatWindow.scrollHeight;
+        });
     }
+
+    
 }
 
 export const chatBot = new ChatBot();
