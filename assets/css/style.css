@@ -147,7 +147,7 @@ header {
     top: 0px;
     justify-content: space-between;
     align-items: center;
-    z-index: 1000;
+    z-index: 5000;
     height: var(--header-height);
     box-sizing: border-box;
 }
@@ -235,7 +235,6 @@ header nav ul li a:hover::after {
 .navbar-dropdown {
     position: relative;
     flex-direction: column;
-    
 }
 
 .navbar-dropdown span {
@@ -742,7 +741,7 @@ header nav ul li a:hover::after {
     margin: 0;
     border-radius: 10px;
     display: none; 
-    z-index: 1001;
+    z-index: 3001;
     box-shadow: var(--shadow);
 }
 
@@ -805,6 +804,17 @@ header nav ul li a:hover::after {
         #fff 33.33% 66.66%,
         #21468b 66.66% 100%
     );
+}
+
+/* release notes */
+
+#release-notes {
+    display: none;
+    flex-direction: column;
+}
+
+#release-notes hr {
+    width: 100%;
 }
 
 /* chatbot */
