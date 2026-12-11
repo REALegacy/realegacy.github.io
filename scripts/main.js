@@ -8,6 +8,7 @@ import { GaleryCard } from "./components/GaleryCard.js";
 import { popupHandler } from "./classes/PopupHandler.js";
 import Translator from "./classes/Translator.js";
 import { chatBot } from "./classes/ChatBot.js";
+import { releaseNotesManager } from "./classes/ReleaseNotesManager.js";
 
 const translator = new Translator({
     basePath: "data/lang",
@@ -32,7 +33,7 @@ async function loadTranslations() {
 function setFFlags() {
     const fflags = [
         {
-            name: "chatBotEnabled",
+            name: "releaseNotesEnabled",
             value: false
         }
     ]
@@ -202,6 +203,10 @@ document.querySelectorAll(".custom-dropdown").forEach(dropdown => {
     })
 });
 
+// release notes
+
+releaseNotesManager.init(getFFlagBool("releaseNotesEnabled"));
+
 // galery
 
 let randomCard = null;
@@ -247,9 +252,10 @@ backPopupButtons.forEach((elemnt) => {
     })
 })
 
+
 // functions
 
-// setFFlags()
+setFFlags()
 changeFont(window.localStorage.getItem("REALegacy/font") || "mayan")
 changeTheme(window.localStorage.getItem("REALegacy/theme") || "auto");
 updateTitle();
