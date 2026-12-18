@@ -205,7 +205,12 @@ document.querySelectorAll(".custom-dropdown").forEach(dropdown => {
 
 // release notes
 
-releaseNotesManager.init(getFFlagBool("releaseNotesEnabled"));
+async function loadReleaseNotes() {
+    await releaseNotesManager.init();
+    await releaseNotesManager.showNotes();
+}
+
+
 
 // galery
 
@@ -255,8 +260,8 @@ backPopupButtons.forEach((elemnt) => {
 
 // functions
 
-setFFlags()
-changeFont(window.localStorage.getItem("REALegacy/font") || "mayan")
+// setFFlags();
+changeFont(window.localStorage.getItem("REALegacy/font") || "mayan");
 changeTheme(window.localStorage.getItem("REALegacy/theme") || "auto");
 updateTitle();
 showModPackStatus();
@@ -266,6 +271,7 @@ loadTranslations();
 
 async function yielded() {
     await chatBot.initialize(getFFlagBool("chatBotEnabled"));
+    await loadReleaseNotes();
 }
 
 yielded()
