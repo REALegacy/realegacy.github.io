@@ -2,206 +2,215 @@
     "info":{
         "modPackLink": "",
         "modPackVersion": 1,
-        "version": "26.2",
-        "websiteReleases": [
-            {
-                "releaseVersionName": "0.0.0",
-                "pullRequestId": 0,
-                "releaseId": 0,
-                "autors": [
-                     "foodeggs7"
-                ],
-                "notes": "note summary",
-                "fixes": [""],
-                "changes":[""],
-                "adds": [""], 
-                "removals": [""],
-                "fflags": [""],
-                "solvedIseus": [
-                    {
-                        "autor": "dummy",
-                        "description": "",
-                        "id": 0
-                    }
-                ]
-            },
-            {
-                "releaseVersionName": "1.0.0-initial-release",
-                "pullRequestId": 1,
-                "releaseId": 1,
-                "autors": [
-                     "foodeggs7"
-                ],
-                "notes": "This is the initial release.",
-                "fixes": [""],
-                "changes":["mod compitability status"],
-                "adds": [
-                    "disclaimer text to hero image",
-                    "dropdown class", 
-                    "font selector dropdown"
-                ], 
-                "removals": [""],
-                "fflags": [""],
-                "solvedIseus": []
-            },
-            {
-                "releaseVersionName": "1.1.0",
-                "pullRequestId": 2,
-                "releaseId": 2,
-                "autors": [
-                     "foodeggs7"
-                ],
-                "notes": "new small update.",
-                "fixes": ["made comitability status clearer"],
-                "changes":[""],
-                "adds": [
-                    "debounce to download button",
-                    "font dropdown"
-                ], 
-                "removals": [""],
-                "fflags": [""],
-                "solvedIseus": []
-            },
-            {
-                "releaseVersionName": "1.2.0",
-                "pullRequestId": 4,
-                "releaseId": 3,
-                "autors": [
-                     "foodeggs7"
-                ],
-                "notes": "Yes added smartwatch view!",
-                "fixes": ["made comitability status clearer"],
-                "changes":["hero image is now an screenshot actualy taken in the server"],
-                "adds": [
-                    "themes dark and light and system by defould"
-                ], 
-                "removals": [""],
-                "fflags": [""],
-                "solvedIseus": []
-            },
-            {
-                "releaseVersionName": "1.3.0",
-                "pullRequestId": 8,
-                "releaseId": 4,
-                "autors": [
-                     "foodeggs7"
-                ],
-                "notes": "we can for real build a legacy now!",
-                "fixes": [""],
-                "changes":[""],
-                "adds": [
-                    "galery where you can view screenshots taken in the server",
-                    "an way to submit screenshots or edit your profile, profiles come added later"
-                ], 
-                "removals": [""],
-                "fflags": [""],
-                "solvedIseus": []
-            },
-            {
-                "releaseVersionName": "1.4.0",
-                "pullRequestId": 10,
-                "releaseId": 5,
-                "autors": [
-                     "foodeggs7"
-                ],
-                "notes": "you prefer say hallo or hello?",
-                "fixes": [""],
-                "changes":[""],
-                "adds": ["translations for nl and en"], 
-                "removals": [""],
-                "fflags": [""],
-                "solvedIseus": []
-            },
-            {
-                "releaseVersionName": "1.5.0",
-                "pullRequestId": 12,
-                "releaseId": 6,
-                "autors": [
-                     "foodeggs7"
-                ],
-                "notes": "dropdowns and some fixes.",
-                "fixes": [
-                    "translations not loading on first load",
-                    "missed translation",
-                    "modpack state colors not good visible in dark mode"
-                ],
-                "changes":[""],
-                "adds": ["dropdowns on navbar"], 
-                "removals": [""],
-                "fflags": [""],
-                "solvedIseus": []
-            },
-            {
-                "releaseVersionName": "1.6.0",
-                "pullRequestId": 14,
-                "releaseId": 7,
-                "autors": [
-                     "foodeggs7"
-                ],
-                "notes": "whats that? I hear a clanker talking.",
-                "fixes": ["modpack outdated color not being correct"],
-                "changes":[""],
-                "adds": ["fake chat bot, its functional and can be turned on with fastFllags in local storage."], 
-                "removals": [""],
-                "fflags": ["chatBotEnabled | boolean"],
-                "solvedIseus": []
-            },
-            {
-                "releaseVersionName": "1.6.1",
-                "pullRequestId": 16,
-                "releaseId": 8,
-                "autors": [
-                     "foodeggs7"
-                ],
-                "notes": "small patch to fix a crash!",
-                "fixes": ["an crash that hapened when langouge not exist in localstorage"],
-                "changes":[""],
-                "adds": [""], 
-                "removals": [""],
-                "fflags": ["chatBotEnabled | boolean"],
-                "solvedIseus": []
-            },
-            {
-                "releaseVersionName": "1.7.0",
-                "pullRequestId": 18,
-                "releaseId": 9,
-                "autors": [
-                     "foodeggs7"
-                ],
-                "notes": "the fake chatbot is done now. \n it have 2 genders and can talk 2ith real sound in 2 langouges nl and en",
-                "fixes": [""],
-                "changes":[""],
-                "adds": [""], 
-                "removals": [""],
-                "fflags": [""],
-                "solvedIseus": []
-            },
-            {
-                "releaseVersionName": "1.8.0",
-                "pullRequestId": 20,
-                "releaseId": 10,
-                "autors": [
-                     "foodeggs7"
-                ],
-                "notes": "the section you see this text on is added as an experimental feature \n enable it with fflag releaseNotesEnabled in local storage",
-                "fixes": [
-                    "z-index isseu in header dropdowns when galery view is opened",
-                    "Chatbot text chat not automaticaly scrolling"
-                ],
-                "changes":[""],
-                "adds": ["release notes page as an experimental feature"], 
-                "removals": ["test screenshots in galery"],
-                "fflags": ["releaseNotesEnabled | boolean"],
-                "solvedIseus": [
-                    {
-                        "autor": "dummy",
-                        "description": "description here",
-                        "id": 0
-                    }
-                ]
-            }
-        ]
+        "version": "26.2"
     },
+    "websiteReleases": [
+        {
+            "releaseVersionName": "0.0.0",
+            "pullRequestId": 0,
+            "releaseId": 0,
+            "autors": [
+                    "foodeggs7"
+            ],
+            "notes": "note summary",
+            "fixes": [""],
+            "changes":[""],
+            "adds": [""], 
+            "removals": [""],
+            "fflags": [""],
+            "solvedIseus": [
+                {
+                    "autor": "dummy",
+                    "description": "",
+                    "id": 0
+                }
+            ]
+        },
+        {
+            "releaseVersionName": "1.0.0-initial-release",
+            "pullRequestId": 1,
+            "releaseId": 1,
+            "autors": [
+                    "foodeggs7"
+            ],
+            "notes": "This is the initial release.",
+            "fixes": [""],
+            "changes":["mod compitability status"],
+            "adds": [
+                "disclaimer text to hero image",
+                "dropdown class", 
+                "font selector dropdown"
+            ], 
+            "removals": [""],
+            "fflags": [""],
+            "solvedIseus": []
+        },
+        {
+            "releaseVersionName": "1.1.0",
+            "pullRequestId": 2,
+            "releaseId": 2,
+            "autors": [
+                    "foodeggs7"
+            ],
+            "notes": "new small update.",
+            "fixes": ["made comitability status clearer"],
+            "changes":[""],
+            "adds": [
+                "debounce to download button",
+                "font dropdown"
+            ], 
+            "removals": [""],
+            "fflags": [""],
+            "solvedIseus": []
+        },
+        {
+            "releaseVersionName": "1.2.0",
+            "pullRequestId": 4,
+            "releaseId": 3,
+            "autors": [
+                    "foodeggs7"
+            ],
+            "notes": "Yes added smartwatch view!",
+            "fixes": ["made comitability status clearer"],
+            "changes":["hero image is now an screenshot actualy taken in the server"],
+            "adds": [
+                "themes dark and light and system by defould"
+            ], 
+            "removals": ["disclaimer text in hero image"],
+            "fflags": [""],
+            "solvedIseus": []
+        },
+        {
+            "releaseVersionName": "1.3.0",
+            "pullRequestId": 8,
+            "releaseId": 4,
+            "autors": [
+                    "foodeggs7"
+            ],
+            "notes": "we can for real build a legacy now!",
+            "fixes": [""],
+            "changes":[""],
+            "adds": [
+                "galery where you can view screenshots taken in the server",
+                "an way to submit screenshots or edit your profile, profiles come added later"
+            ], 
+            "removals": [""],
+            "fflags": [""],
+            "solvedIseus": []
+        },
+        {
+            "releaseVersionName": "1.4.0",
+            "pullRequestId": 10,
+            "releaseId": 5,
+            "autors": [
+                    "foodeggs7"
+            ],
+            "notes": "you prefer say hallo or hello?",
+            "fixes": [""],
+            "changes":[""],
+            "adds": ["translations for nl and en"], 
+            "removals": [""],
+            "fflags": [""],
+            "solvedIseus": []
+        },
+        {
+            "releaseVersionName": "1.5.0",
+            "pullRequestId": 12,
+            "releaseId": 6,
+            "autors": [
+                    "foodeggs7"
+            ],
+            "notes": "dropdowns and some fixes.",
+            "fixes": [
+                "translations not loading on first load",
+                "missed translation",
+                "modpack state colors not good visible in dark mode"
+            ],
+            "changes":[""],
+            "adds": ["dropdowns on navbar"], 
+            "removals": [""],
+            "fflags": [""],
+            "solvedIseus": []
+        },
+        {
+            "releaseVersionName": "1.6.0",
+            "pullRequestId": 14,
+            "releaseId": 7,
+            "autors": [
+                    "foodeggs7"
+            ],
+            "notes": "whats that? I hear a clanker talking.",
+            "fixes": ["modpack outdated color not being correct"],
+            "changes":[""],
+            "adds": ["fake chat bot, its functional and can be turned on with fastFllags in local storage."], 
+            "removals": [""],
+            "fflags": ["chatBotEnabled | boolean"],
+            "solvedIseus": []
+        },
+        {
+            "releaseVersionName": "1.6.1",
+            "pullRequestId": 16,
+            "releaseId": 8,
+            "autors": [
+                    "foodeggs7"
+            ],
+            "notes": "small patch to fix a crash!",
+            "fixes": ["an crash that hapened when langouge not exist in localstorage"],
+            "changes":[""],
+            "adds": [""], 
+            "removals": [""],
+            "fflags": ["chatBotEnabled | boolean"],
+            "solvedIseus": []
+        },
+        {
+            "releaseVersionName": "1.7.0",
+            "pullRequestId": 18,
+            "releaseId": 9,
+            "autors": [
+                    "foodeggs7"
+            ],
+            "notes": "the fake chatbot is done now. \nit have 2 genders and can talk with real sound in 2 langouges nl and en",
+            "fixes": [""],
+            "changes":[""],
+            "adds": [""], 
+            "removals": [""],
+            "fflags": [""],
+            "solvedIseus": []
+        },
+        {
+            "releaseVersionName": "1.8.0",
+            "pullRequestId": 20,
+            "releaseId": 10,
+            "autors": [
+                    "foodeggs7"
+            ],
+            "notes": "the section you see this text on is added as an experimental feature \nenable it with fflag releaseNotesEnabled in local storage",
+            "fixes": [
+                "z-index isseu in header dropdowns when galery view is opened",
+                "Chatbot text chat not automaticaly scrolling"
+            ],
+            "changes":[""],
+            "adds": ["release notes page as an experimental feature"], 
+            "removals": ["test screenshots in galery"],
+            "fflags": ["releaseNotesEnabled | boolean"],
+            "solvedIseus": []
+        },
+        {
+            "releaseVersionName": "1.9.0",
+            "pullRequestId": 22,
+            "releaseId": 11,
+            "autors": [
+                "foodeggs7"
+            ],
+            "notes": "Were you looking at? at me! ye thats right im added in this version",
+            "fixes": [""],
+            "changes":[""],
+            "adds": ["Release notes page"], 
+            "removals": [""],
+            "fflags": [""],
+            "solvedIseus": []
+        }
+    ],
     "galery": {
         "images": [
             {
