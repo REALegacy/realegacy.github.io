@@ -135,6 +135,10 @@ body {
     box-sizing: border-box;
 }
 
+.wrap-line-break {
+    white-space: pre-line;
+}
+
 header {
     background-color: var(--header);
     color: var(--header-text);
@@ -666,6 +670,17 @@ header nav ul li a:hover::after {
     background-color: var(--background);
 }
 
+.padded-section,
+.padded-section-odd {
+    display: flex;
+    flex-direction: column;
+    gap: 1lvh;
+}
+
+hr {
+    width: 95%;
+}
+
 .label {
     height: 20px;
     padding: 1lvh;
@@ -815,6 +830,110 @@ header nav ul li a:hover::after {
 
 #release-notes hr {
     width: 100%;
+}
+
+#history-releases,
+#history-releases-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1lvh;
+}
+
+.release-note-card {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid var(--cta);
+    border-radius: 10px;
+    box-sizing: border-box;
+    padding: 1lvh;
+    gap: 1lvh;
+}
+
+.release-note-card-top {
+    display: flex;
+    gap: 1lvh;
+    flex-wrap: wrap;
+}
+
+.release-notes-card-label {
+    display: flex;
+    background-color: var(--cta);
+    color: var(--cta-text);
+    border-radius: 100px;
+    padding: 5px; 
+    box-sizing: border-box; 
+    text-decoration: none;
+}
+
+button.release-notes-card-label {
+    cursor: pointer;
+    border: none;
+}
+
+.release-notes-card-label:hover {
+    filter: brightness(0.9);
+}
+
+.release-note-card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 1lvh;
+}
+
+.release-note-card-inner-card {
+    background-color: var(--secondary);
+    color: var(--text-secondary);
+    border-radius: 10px;
+    border-bottom-left-radius: 0px;
+    border-top-left-radius: 0px;
+    border-left: 2px solid var(--cta);
+    padding: 1lvh;
+    display: flex;
+    flex-direction: column;
+    gap: 1lvh;
+}
+
+.release-note-card-inner-card h3 {
+    margin: 0px;
+}
+
+.release-note-card-inner-card-list {
+    display: flex;
+    flex-direction: column;
+    padding: 1lvh;
+    margin: 0px;
+    gap: 1lvh;
+}
+
+.release-note-card-inner-card-li {
+    padding: 0px;
+}
+
+.release-note-card-inner-card-li-a:visited {
+    color: blue;
+}
+
+.release-note-card-release-cats {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    /* padding: 1lvh; */
+    gap: 1lvh;
+}
+
+.release-note-card-inner-card-li-span,
+.release-note-card-span {
+    word-wrap: break-word;
+}
+
+.release-note-card-release-cats > .release-note-card-inner-card {
+    flex: 1;
+}
+
+.release-note-card-isseus {
+    display: flex;
+    flex-direction: column;
+    gap: 1lvh;
 }
 
 /* chatbot */
